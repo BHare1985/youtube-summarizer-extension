@@ -6,8 +6,8 @@
   
   const SCRIPT_PREFIX = "Gemini Summarizer (Filler):";
   const STORAGE_KEY_PROMPT = "geminiPromptForNextLoad";
-  const MAX_ATTEMPTS = 10;
-  const ATTEMPT_DELAY_MS = 500;
+  const MAX_ATTEMPTS = 15;
+  const ATTEMPT_DELAY_MS = 300;
   let attempts = 0;
   let observer = null;
   let hasPromptToFill = false;
